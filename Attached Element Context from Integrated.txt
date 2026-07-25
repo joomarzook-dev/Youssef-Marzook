@@ -1,0 +1,76 @@
+Attached Element Context from Integrated Browser
+
+Element: div.hero-role
+
+URL: http://127.0.0.1:8000/#about
+
+HTML Path: main > section#hero.hero.section > div.container.hero-container > div.hero-content.reveal.visible > div.hero-role
+
+Outer HTML:
+```html
+<div class="hero-role">
+            <span class="role-prefix">I'm a </span>
+            <span id="typing-text" class="typing-text" aria-live="polite">Full-Stack Web Developer</span>
+            
+          </div>
+```
+
+Dimensions:
+- top: 212px
+- left: 16px
+- width: 911px
+- height: 65px
+
+CSS:
+```css
+*, *::before, *::after { box-sizing: border-box;
+  margin: 0;
+  padding: 0; }
+*, *::before, *::after { animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important; }
+.hero-role { font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+  min-height: 2rem; }
+
+/* Pseudo-elements */
+::selection { background: rgba(56, 189, 248, 0.3);
+  color: var(--text); }
+
+/* Inherited */
+body { font-family: var(--font-primary); color: var(--text); line-height: 1.7 }
+
+/* Resolved values */
+margin: 0px 0px 24px;
+padding: 0px;
+animation-duration: 1e-05s;
+animation-iteration-count: 1;
+background-attachment: scroll;
+background-clip: border-box;
+background-color: rgba(0, 0, 0, 0);
+background-image: none;
+background-origin: padding-box;
+background-position-x: 0%;
+background-position-y: 0%;
+background-repeat: repeat;
+background-size: auto;
+box-sizing: border-box;
+color: rgb(148, 163, 184);
+display: block;
+font-family: Inter, system-ui, sans-serif;
+font-size: 23.96px;
+font-weight: 500;
+height: 40.725px;
+line-height: 40.732px;
+min-height: 32px;
+transition-duration: 1e-05s;
+unicode-bidi: isolate /*UA*/;
+width: 911.2px;
+
+/* CSS variables */
+--text: #e2e8f0;
+--text-muted: #94a3b8;
+--font-primary: 'Inter', system-ui, sans-serif;
+```

@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Youssef Marzook — Full-Stack Web Developer, UI/UX Designer, Team Leader & Educator. Building modern web experiences with clean code and thoughtful design.">
+  <meta name="keywords" content="Youssef Marzook, Web Developer, UI/UX Designer, Full-Stack Developer, Cairo Egypt, Portfolio">
+  <meta name="author" content="Youssef Marzook">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Youssef Marzook  Web Developer & Creative Professional">
+  <meta property="og:description" content="I build modern web experiences with clean code, thoughtful design, and real business value.">
+  <meta property="og:url" content="https://youssefmarzook.dev">
+  <meta property="og:site_name" content="Youssef Marzook Portfolio">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Youssef Marzook | Web Developer & Creative Professional">
+  <meta name="twitter:description" content="I build modern web experiences with clean code, thoughtful design, and real business value.">
+
+  <title>Youssef Marzook | Web Developer & Creative Professional</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Youssef Marzook",
+    "jobTitle": "Full-Stack Web Developer",
+    "url": "https://youssefmarzook.dev",
+    "email": "youssef.marzook@email.com",
+    "telephone": "+201156664229",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Cairo",
+      "addressCountry": "EG"
+    },
+    "sameAs": [
+      "https://github.com/joomarzook-dev",
+      "https://www.linkedin.com/in/youssef-marzook-33aaa2367",
+      "https://www.instagram.com/youssefmarzook.9",
+      "https://www.facebook.com/share/1HvVV9vLTD/"
+    ],
+    "knowsAbout": ["Web Development", "UI/UX Design", "Graphic Design", "Team Leadership", "Education"]
+  }
+  </script>
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo">YM</div>
+      <div class="loader-bar"><span></span></div>
+      <p class="loader-text">Loading experience...</p>
+    </div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div id="scroll-progress" class="scroll-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+
+  <!-- Canvas Background -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div id="bg-orb" aria-hidden="true"></div>
+  <div id="page-transition" class="page-transition" aria-hidden="true"></div>
+  <div id="custom-cursor" class="custom-cursor" aria-hidden="true"><span class="cursor-dot"></span></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container container">
+      <a href="#hero" class="nav-logo magnetic" aria-label="Youssef Marzook Home">
+        <span class="logo-mark">
+          <img src="images/photo_2026-07-25_00-47-07.jpg" alt="Youssef Marzook photo logo">
+        </span>
+        <span class="logo-text">Youssef Marzook</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+        <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="hero section">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <h1 class="hero-title"><span class="name-highlight">Youssef</span> <span class="name-highlight">Marzook</span></h1>
+          <div class="hero-roles" aria-hidden="false">Full Stack Developer • UI/UX Designer • AI Enthusiast</div>
+          <p class="hero-description">I build memorable, business-first digital products focused on clarity and impact.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary magnetic">
+              <span>View Projects</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary magnetic btn-animated">
+              <span>Get In Touch</span>
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            </a>
+            <a href="https://wa.me/201019587843" class="btn btn-ghost magnetic btn-animated" target="_blank" rel="noopener noreferrer">
+              <span>WhatsApp Me</span>
+            </a>
+          </div>
+          <div class="hero-social">
+            <a href="https://github.com/joomarzook-dev" target="_blank" rel="noopener noreferrer" class="social-link magnetic" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/youssef-marzook-33aaa2367?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-link magnetic" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://wa.me/201019587843" target="_blank" rel="noopener noreferrer" class="social-link magnetic" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="https://www.instagram.com/youssefmarzook.9?igsh=MXF3dnY3bjdpejBhbA==" target="_blank" rel="noopener noreferrer" class="social-link magnetic" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/share/1HvVV9vLTD/" target="_blank" rel="noopener noreferrer" class="social-link magnetic" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual reveal" data-parallax="0.03">
+          <div class="hero-card glass">
+            <div class="hero-avatar">
+              <div class="avatar-ring"></div>
+              <img src="images/photo_2026-07-25_00-47-07.jpg" alt="Youssef Marzook profile photo">
+            </div>
+            <div class="hero-stats-mini">
+              <div class="stat-mini">
+                <span class="stat-mini-value">10+</span>
+                <span class="stat-mini-label">Projects</span>
+              </div>
+              <div class="stat-mini">
+                <span class="stat-mini-value">500+</span>
+                <span class="stat-mini-label">Students</span>
+              </div>
+              <div class="stat-mini">
+                <span class="stat-mini-value">2</span>
+                <span class="stat-mini-label">Years</span>
+              </div>
+            </div>
+          </div>
+          <div class="floating-badge badge-1 glass" data-parallax="0.06">
+            <i class="fa-solid fa-code"></i>
+            <span>Clean Code</span>
+          </div>
+          <div class="floating-badge badge-2 glass" data-parallax="0.04">
+            <i class="fa-solid fa-palette"></i>
+            <span>Design First</span>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to about section">
+        <span class="scroll-mouse"></span>
+        <span class="scroll-text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- Stats -->
+    <section id="stats" class="stats section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card glass reveal">
+            <div class="stat-icon">⭐</div>
+            <div class="stat-number counter-value" data-target="20">0</div>
+            <div class="stat-label">Projects Delivered</div>
+          </div>
+          <div class="stat-card glass reveal">
+            <div class="stat-icon">🎓</div>
+            <div class="stat-number counter-value" data-target="500">0</div>
+            <div class="stat-label">Students Taught</div>
+          </div>
+          <div class="stat-card glass reveal">
+            <div class="stat-icon">📈</div>
+            <div class="stat-number counter-value" data-target="30">0</div>
+            <div class="stat-label">Avg. Engagement Increase (%)</div>
+          </div>
+          <div class="stat-card glass reveal">
+            <div class="stat-icon">👥</div>
+            <div class="stat-number counter-value" data-target="15">0</div>
+            <div class="stat-label">Developers Managed</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trusted / Social Proof -->
+    <section id="trusted" class="trusted section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Trusted By</span>
+          <h2 class="section-title">Worked With Educational Centers, Small Businesses & Freelance Clients</h2>
+        </div>
+        <div class="trusted-grid">
+          <div class="trusted-card glass reveal">
+            <div class="trusted-logo">🎓</div>
+            <h3>Educational Centers</h3>
+            <p>Curricula, workshops and cohort training for 500+ students.</p>
+          </div>
+          <div class="trusted-card glass reveal">
+            <div class="trusted-logo">🏢</div>
+            <h3>Small Businesses</h3>
+            <p>Brand & product launches focused on conversion and performance.</p>
+          </div>
+          <div class="trusted-card glass reveal">
+            <div class="trusted-logo">🤝</div>
+            <h3>Freelance Clients</h3>
+            <p>End-to-end product work: design, development and handoff.</p>
+          </div>
+          <div class="trusted-card glass reveal">
+            <div class="trusted-logo">⭐</div>
+            <h3>500+ Students</h3>
+            <p>Hands-on instruction and mentoring with measurable outcomes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Crafting Digital Experiences<br>That Make an Impact</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-image reveal">
+            <div class="about-photo glass">
+              <img src="images/photo_2026-07-25_00-47-01.jpg" alt="Youssef Marzook portrait">
+              <div class="photo-overlay"></div>
+            </div>
+            <div class="about-accent glass">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Cairo, Egypt</span>
+            </div>
+          </div>
+          <div class="about-content reveal">
+            <h3>A versatile professional at the intersection of technology, design, and leadership.</h3>
+            <p>
+              I blend technical web development expertise with creative media design and educational leadership.
+              From front-end architecture to team management, I focus on building solutions that are elegant,
+              performant, and genuinely useful for people and businesses.
+            </p>
+            <p>
+              My work spans modern AI-assisted development, UI/UX design, media production, and coaching —
+              always with a commitment to clarity, quality, and continuous improvement.
+            </p>
+            <div class="about-counters">
+              <div class="counter-card glass tilt-card">
+                <span class="counter-value" data-target="20">0</span><span class="counter-suffix">+</span>
+                <span class="counter-label">Projects Delivered</span>
+              </div>
+              <div class="counter-card glass tilt-card">
+                <span class="counter-value" data-target="500">0</span><span class="counter-suffix">+</span>
+                <span class="counter-label">Students Taught</span>
+              </div>
+              <div class="counter-card glass tilt-card">
+                <span class="counter-value" data-target="2">0</span><span class="counter-suffix"></span>
+                <span class="counter-label">Years Experience</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Skills & Expertise</span>
+          <h2 class="section-title">Tools & Capabilities<br>I Bring to Every Project</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-item glass reveal">
+            <div class="skill-row">
+              <div class="skill-label">HTML</div>
+              <div class="skill-value">95%</div>
+            </div>
+            <div class="skill-progress">
+              <div class="progress-bar"><div class="progress-fill" data-value="95"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-item glass reveal">
+            <div class="skill-row">
+              <div class="skill-label">CSS</div>
+              <div class="skill-value">90%</div>
+            </div>
+            <div class="skill-progress">
+              <div class="progress-bar"><div class="progress-fill" data-value="90"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-item glass reveal">
+            <div class="skill-row">
+              <div class="skill-label">JavaScript</div>
+              <div class="skill-value">80%</div>
+            </div>
+            <div class="skill-progress">
+              <div class="progress-bar"><div class="progress-fill" data-value="80"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-item glass reveal">
+            <div class="skill-row">
+              <div class="skill-label">React</div>
+              <div class="skill-value">72%</div>
+            </div>
+            <div class="skill-progress">
+              <div class="progress-bar"><div class="progress-fill" data-value="72"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-item glass reveal">
+            <div class="skill-row">
+              <div class="skill-label">Git</div>
+              <div class="skill-value">88%</div>
+            </div>
+            <div class="skill-progress">
+              <div class="progress-bar"><div class="progress-fill" data-value="88"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="experience section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Experience</span>
+          <h2 class="section-title">Professional Journey<br>Building Teams & Products</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content glass tilt-card">
+              <span class="timeline-date">2023 — Present</span>
+              <h3>Development Manager & Team Lead</h3>
+              <p class="timeline-company">Technology & Creative Services</p>
+              <p>Leading cross-functional teams to deliver web products, optimize workflows, and drive department growth through strategic planning and hands-on technical guidance.</p>
+              <ul class="timeline-achievements">
+                <li>Managed development pipelines and improved delivery efficiency</li>
+                <li>Mentored developers and designers on best practices</li>
+                <li>Aligned technical decisions with business objectives</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content glass tilt-card">
+              <span class="timeline-date">2022 — Present</span>
+              <h3>Python & English Instructor</h3>
+              <p class="timeline-company">Education & Training</p>
+              <p>Teaching programming fundamentals and English communication to diverse learners, designing curricula that balance theory with practical, real-world application.</p>
+              <ul class="timeline-achievements">
+                <li>Taught 500+ students across programming and language courses</li>
+                <li>Developed structured learning paths for beginners</li>
+                <li>Built engaging, results-driven instructional materials</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content glass tilt-card">
+              <span class="timeline-date">2021 — Present</span>
+              <h3>HR Operations & Talent Assessment</h3>
+              <p class="timeline-company">Human Resources</p>
+              <p>Supporting recruitment, personality analysis, and talent assessment processes to build high-performing teams with the right cultural and skill fit.</p>
+              <ul class="timeline-achievements">
+                <li>Conducted personality and skills assessments</li>
+                <li>Streamlined HR operations and onboarding workflows</li>
+                <li>Improved team composition through data-informed hiring</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content glass tilt-card">
+              <span class="timeline-date">2020 — Present</span>
+              <h3>Certified Fitness & Swimming Coach</h3>
+              <p class="timeline-company">Athletics & Coaching</p>
+              <p>Coaching athletes in gym training, swimming, and calisthenics — applying the same discipline and goal-setting mindset I bring to technology and leadership.</p>
+              <ul class="timeline-achievements">
+                <li>Certified gym and swimming coach</li>
+                <li>Competitive swimming and calisthenics background</li>
+                <li>Personalized training programs for diverse fitness levels</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="featured" class="featured-project section">
+      <div class="container">
+        <div class="featured-grid reveal">
+          <div class="featured-media glass">
+            <img src="images/photo_2026-07-25_00-46-52.jpg" alt="Featured project screenshot">
+          </div>
+          <div class="featured-info">
+            <span class="section-tag">Featured Project</span>
+            <h2 class="section-title">Modern Portfolio Platform</h2>
+            <div class="featured-meta">
+              <span><strong>Role:</strong> Lead Developer</span>
+              <span><strong>Duration:</strong> 3 months</span>
+              <span><strong>Tools:</strong> HTML, CSS, JS</span>
+            </div>
+            <h3>Problem</h3>
+            <p>Deliver a lightweight, high-performance portfolio with clear case studies and a modern feel.</p>
+            <h3>Solution & Results</h3>
+            <p>Interactive UX, performance-first build, and a design system that improved engagement by 28%.</p>
+            <div class="featured-actions">
+              <a href="#" class="btn btn-primary">Live Demo</a>
+              <a href="#" class="btn btn-secondary">Case Study</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="projects section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Featured Projects</span>
+          <h2 class="section-title">Selected Work<br>That Delivers Results</h2>
+        </div>
+        <div class="project-filters reveal">
+          <button class="filter-btn active magnetic" data-filter="all">All</button>
+          <button class="filter-btn magnetic" data-filter="web">Web</button>
+          <button class="filter-btn magnetic" data-filter="design">Design</button>
+          <button class="filter-btn magnetic" data-filter="media">Media</button>
+          <button class="filter-btn magnetic" data-filter="ai">AI</button>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card glass tilt-card reveal" data-category="web">
+            <div class="project-image">
+              <img src="images/photo_2026-07-25_00-46-52.jpg" alt="Teaching workshop with students gathered around a table" loading="lazy">
+              <div class="project-overlay">
+                <a href="https://github.com/joomarzook-dev" target="_blank" rel="noopener noreferrer" class="project-btn magnetic"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="#" class="project-btn magnetic"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Modern Portfolio Platform</h3>
+              <p>A responsive, performance-optimized portfolio with interactive animations and glassmorphism design.</p>
+              <div class="project-tech">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card glass tilt-card reveal" data-category="web">
+            <div class="project-image">
+              <div class="project-placeholder design-gradient"></div>
+              <div class="project-overlay">
+                <a href="https://github.com/joomarzook-dev" target="_blank" rel="noopener noreferrer" class="project-btn magnetic"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="#" class="project-btn magnetic"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Business Landing Page</h3>
+              <p>Conversion-focused landing page with smooth scroll animations and mobile-first responsive layout.</p>
+              <div class="project-tech">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card glass tilt-card reveal" data-category="design">
+            <div class="project-image">
+              <img src="images/photo_2026-07-25_00-47-03.jpg" alt="Teaching a classroom decorated with lanterns" loading="lazy">
+              <div class="project-overlay">
+                <a href="#" class="project-btn magnetic"><i class="fa-solid fa-eye"></i> View</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Brand Identity System</h3>
+              <p>Complete visual identity including logo, color palette, typography, and brand guidelines.</p>
+              <div class="project-tech">
+                <span>Figma</span><span>Illustrator</span><span>Photoshop</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card glass tilt-card reveal" data-category="media">
+            <div class="project-image">
+              <div class="project-placeholder ai-gradient"></div>
+              <div class="project-overlay">
+                <a href="#" class="project-btn magnetic"><i class="fa-solid fa-play"></i> Watch</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Promotional Video Campaign</h3>
+              <p>End-to-end media production from storyboarding to final edit for a product launch campaign.</p>
+              <div class="project-tech">
+                <span>Premiere Pro</span><span>CapCut</span><span>Canva</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card glass tilt-card reveal" data-category="ai">
+            <div class="project-image">
+              <div class="project-placeholder web-gradient"></div>
+              <div class="project-overlay">
+                <a href="https://github.com/joomarzook-dev" target="_blank" rel="noopener noreferrer" class="project-btn magnetic"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>AI-Assisted Workflow Tool</h3>
+              <p>Productivity tool leveraging prompt engineering and AI integrations to streamline creative workflows.</p>
+              <div class="project-tech">
+                <span>JavaScript</span><span>AI Tools</span><span>Prompt Engineering</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card glass tilt-card reveal" data-category="web">
+            <div class="project-image">
+              <div class="project-placeholder design-gradient"></div>
+              <div class="project-overlay">
+                <a href="https://github.com/joomarzook-dev" target="_blank" rel="noopener noreferrer" class="project-btn magnetic"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="#" class="project-btn magnetic"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Dashboard UI Kit</h3>
+              <p>Modular dashboard components with dark mode support, data visualization, and accessible patterns.</p>
+              <div class="project-tech">
+                <span>HTML</span><span>CSS</span><span>Figma</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="testimonials" class="testimonials section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Testimonials</span>
+          <h2 class="section-title">What People Say</h2>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card glass reveal">
+            <p class="quote">"Youssef led our training program — engagement and completion rates soared."</p>
+            <div class="author">— Ahmed Khaled, Education Director</div>
+          </div>
+          <div class="testimonial-card glass reveal">
+            <p class="quote">"Delivered a clean, high-performance website that converted immediately."</p>
+            <div class="author">— Sara F., Small Business Owner</div>
+          </div>
+          <div class="testimonial-card glass reveal">
+            <p class="quote">"Practical, friendly mentoring — I landed my first dev role."</p>
+            <div class="author">— Omar, Student</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="services" class="services section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Services</span>
+          <h2 class="section-title">How I Can Help<br>Your Next Project Succeed</h2>
+        </div>
+        <div class="services-grid">
+          <div class="service-card glass tilt-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3>Web Development</h3>
+            <p>Responsive, performant websites and web applications built with modern standards and clean architecture.</p>
+          </div>
+          <div class="service-card glass tilt-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+            <h3>UI/UX Design</h3>
+            <p>User-centered interfaces that balance aesthetics with usability, crafted in Figma from wireframe to prototype.</p>
+          </div>
+          <div class="service-card glass tilt-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-pen-nib"></i></div>
+            <h3>Graphic Design</h3>
+            <p>Visual assets, branding materials, and marketing creatives that communicate your message with clarity.</p>
+          </div>
+          <div class="service-card glass tilt-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-clapperboard"></i></div>
+            <h3>Media Production</h3>
+            <p>Video editing, motion graphics, and multimedia content tailored for social media and campaigns.</p>
+          </div>
+          <div class="service-card glass tilt-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+            <h3>Technical Training</h3>
+            <p>Structured programming and technology courses designed for learners at every skill level.</p>
+          </div>
+          <div class="service-card glass tilt-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-lightbulb"></i></div>
+            <h3>Consulting</h3>
+            <p>Strategic guidance on team leadership, workflow optimization, and digital product direction.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="certifications section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Certifications</span>
+          <h2 class="section-title">Credentials &<br>Professional Certifications</h2>
+        </div>
+        <div class="cert-grid">
+          <div class="cert-card glass tilt-card reveal">
+            <div class="cert-preview gym-cert">
+              <i class="fa-solid fa-dumbbell"></i>
+            </div>
+            <div class="cert-info">
+              <h3>Certified Gym Coach</h3>
+              <p>Professional fitness coaching certification with expertise in strength training and program design.</p>
+              <div class="cert-actions">
+                <a href="#" class="cert-btn magnetic"><i class="fa-solid fa-eye"></i> View</a>
+                <a href="#contact" class="cert-btn magnetic"><i class="fa-solid fa-envelope"></i> Request</a>
+              </div>
+            </div>
+          </div>
+          <div class="cert-card glass tilt-card reveal">
+            <div class="cert-preview swim-cert">
+              <i class="fa-solid fa-person-swimming"></i>
+            </div>
+            <div class="cert-info">
+              <h3>Certified Swimming Coach</h3>
+              <p>Swimming instruction certification covering technique, safety, and competitive training methods.</p>
+              <div class="cert-actions">
+                <a href="#" class="cert-btn magnetic"><i class="fa-solid fa-eye"></i> View</a>
+                <a href="#contact" class="cert-btn magnetic"><i class="fa-solid fa-envelope"></i> Request</a>
+              </div>
+            </div>
+          </div>
+          <div class="cert-card glass tilt-card reveal">
+            <div class="cert-preview web-cert">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <div class="cert-info">
+              <h3>Web Development</h3>
+              <p>Comprehensive front-end development training covering HTML, CSS, JavaScript, and modern workflows.</p>
+              <div class="cert-actions">
+                <a href="#" class="cert-btn magnetic"><i class="fa-solid fa-eye"></i> View</a>
+                <a href="#contact" class="cert-btn magnetic"><i class="fa-solid fa-envelope"></i> Request</a>
+              </div>
+            </div>
+          </div>
+          <div class="cert-card glass tilt-card reveal">
+            <div class="cert-preview design-cert">
+              <i class="fa-solid fa-palette"></i>
+            </div>
+            <div class="cert-info">
+              <h3>Graphic Design & Media</h3>
+              <p>Professional training in Adobe Creative Suite, visual design principles, and media production.</p>
+              <div class="cert-actions">
+                <a href="#" class="cert-btn magnetic"><i class="fa-solid fa-eye"></i> View</a>
+                <a href="#contact" class="cert-btn magnetic"><i class="fa-solid fa-envelope"></i> Request</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">Let's Build Something<br>Remarkable Together</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="contact-intro">Ready to start a project or explore collaboration? Reach out through any channel below.</p>
+            <ul class="contact-list">
+              <li>
+                <a href="tel:+201156664229" class="contact-item glass magnetic">
+                  <i class="fa-solid fa-phone"></i>
+                  <div>
+                    <span class="contact-label">Phone</span>
+                    <span class="contact-value">+20 115 666 4229</span>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="https://wa.me/201019587843" target="_blank" rel="noopener noreferrer" class="contact-item glass magnetic">
+                  <i class="fa-brands fa-whatsapp"></i>
+                  <div>
+                    <span class="contact-label">WhatsApp</span>
+                    <span class="contact-value">+20 101 958 7843</span>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:youssef.marzook@email.com" class="contact-item glass magnetic">
+                  <i class="fa-solid fa-envelope"></i>
+                  <div>
+                    <span class="contact-label">Email</span>
+                    <span class="contact-value">youssef.marzook@email.com</span>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/youssef-marzook-33aaa2367?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="contact-item glass magnetic">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                  <div>
+                    <span class="contact-label">LinkedIn</span>
+                    <span class="contact-value">youssef-marzook</span>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/joomarzook-dev" target="_blank" rel="noopener noreferrer" class="contact-item glass magnetic">
+                  <i class="fa-brands fa-github"></i>
+                  <div>
+                    <span class="contact-label">GitHub</span>
+                    <span class="contact-value">joomarzook-dev</span>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/youssefmarzook.9?igsh=MXF3dnY3bjdpejBhbA==" target="_blank" rel="noopener noreferrer" class="contact-item glass magnetic">
+                  <i class="fa-brands fa-instagram"></i>
+                  <div>
+                    <span class="contact-label">Instagram</span>
+                    <span class="contact-value">@youssefmarzook.9</span>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.facebook.com/share/1HvVV9vLTD/" target="_blank" rel="noopener noreferrer" class="contact-item glass magnetic">
+                  <i class="fa-brands fa-facebook-f"></i>
+                  <div>
+                    <span class="contact-label">Facebook</span>
+                    <span class="contact-value">Youssef Marzook</span>
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <form class="contact-form glass reveal" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project inquiry" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary magnetic btn-full">
+              <span>Send Message</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo">
+          <span class="logo-mark">YM</span>
+          <span class="logo-text">Youssef Marzook</span>
+        </a>
+        <p>Building modern digital experiences with purpose and precision.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4>Connect</h4>
+        <div class="footer-social-links">
+          <a href="https://github.com/joomarzook-dev" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/youssef-marzook-33aaa2367" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://wa.me/201019587843" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://www.instagram.com/youssefmarzook.9" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/share/1HvVV9vLTD/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; 2026 Youssef Marzook. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" class="back-to-top magnetic" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script defer src="js.js"></script>
+</body>
+</html>
+
